@@ -9,22 +9,7 @@
   - size:      "tall" | "wide" | "normal" (controls the masonry layout, optional)
 */
 window.MEDIA = [
-  {
-    type: "video",
-    url: "https://res.cloudinary.com/bpxx0rjd/video/upload/v1794322655/1.mp4",
-    thumbnail: "https://res.cloudinary.com/YOUR_CLOUD_NAME/video/upload/so_2,w_800,q_auto,f_jpg/v1/irl-vibes/sample-clip.mp4",
-    category: "funny moments",
-    title: "Pilla Phone chesindhi ani vadhilesi velthuna Rahul",
-    size: "Normal"
-  },
-  {
-    type: "video",
-    url: " https://res.cloudinary.com/bpxx0rjd/video/upload/v1794322789/2.mp4",
-    thumbnail: "https://res.cloudinary.com/bpxx0rjd/video/upload/v1794322789/2.mp4",
-    category: "funny moments",
-    title: "Pilla Kosam Face wash chesukuntuna Rahul",
-    size: "Normal"
-  },
+  
 {
     type: "video",
     url: "https://res.cloudinary.com/bpxx0rjd/video/upload/v1794323236/6.mov",
