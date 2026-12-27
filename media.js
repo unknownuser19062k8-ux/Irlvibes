@@ -100,19 +100,19 @@ window.MEDIA = [
   
   {
     type: "photo",
-    url: "https://res.cloudinary.com/bpxx0rjd/image/upload/v1794326710/IMG_0373.jpg",
-    thumbnail: "https://res.cloudinary.com/bpxx0rjd/image/upload/v1794326710/IMG_0373.jpg",
+    url: "https://res.cloudinary.com/bpxx0rjd/image/upload/v1794326779/IMG_0363.jpg",
+    thumbnail: "https://res.cloudinary.com/bpxx0rjd/image/upload/v1794326779/IMG_0363.jpg",
     category: "friends",
     title: "Bunny",
     size: "normal"
   },
   {
     type: "photo",
-    url: "https://res.cloudinary.com/bpxx0rjd/image/upload/v1794326792/IMG_0392.jpg",
-    thumbnail: "https://res.cloudinary.com/bpxx0rjd/image/upload/v1794326792/IMG_0392.jpg",
+    url: "https://res.cloudinary.com/bpxx0rjd/image/upload/v1798357392/bunny.png",
+    thumbnail: "https://res.cloudinary.com/bpxx0rjd/image/upload/v1798357392/bunny.png",
     category: "friends",
-    title: "Siddu",
-    size: "normal"
+    title: "Bunny",
+    size: "tall"
   }, 
   {
     type: "photo",
@@ -138,4 +138,44 @@ window.MEDIA = [
     title: "Rahul",
     size: "normal"
   },  
+  {
+    type: "photo",
+    url: "https://res.cloudinary.com/bpxx0rjd/image/upload/v1798358567/IMG_1256.jpg",
+    thumbnail: "https://res.cloudinary.com/bpxx0rjd/image/upload/v1798358567/IMG_1256.jpg",
+    category: "friends",
+    title: "Rahul",
+    size: "normal"
+  },
+  {
+    type: "video",
+    url: "https://res.cloudinary.com/bpxx0rjd/video/upload/v1798357403/rahul.mov",
+    thumbnail: "https://res.cloudinary.com/bpxx0rjd/video/upload/v1798357403/rahul.mov",
+    category: "college",
+    title: "Our Teeta Panulu",
+    size: "Normal"
+  }, 
+  {
+    type: "photo",
+    url: "https://res.cloudinary.com/bpxx0rjd/image/upload/v1798358561/rahul.jpg",
+    thumbnail: "https://res.cloudinary.com/bpxx0rjd/image/upload/v1798358561/rahul.jpg",
+    category: "friends",
+    title: "Rahul",
+    size: "normal"
+  },
+  {
+    type: "photo",
+    url: "https://res.cloudinary.com/bpxx0rjd/image/upload/v1798358570/rahull.jpg",
+    thumbnail: "https://res.cloudinary.com/bpxx0rjd/image/upload/v1798358570/rahull.jpg",
+    category: "friends",
+    title: "Rahul",
+    size: "normal"
+  },
+  {
+    type: "photo",
+    url: "https://res.cloudinary.com/bpxx0rjd/image/upload/v1798358578/IMG_1058.jpg",
+    thumbnail: "https://res.cloudinary.com/bpxx0rjd/image/upload/v1798358578/IMG_1058.jpg",
+    category: "friends",
+    title: "Rahul",
+    size: "normal"
+  },
 ];
